@@ -1,0 +1,15 @@
+{
+  "total_coins": 13,
+  "high_score": 25,
+  "unlocked_skins": [
+    "mario",
+    "luigi"
+  ],
+  "current_skin": "mario",
+  "powerups": {
+    "speed_boost": 0,
+    "jump_boost": 0,
+    "shield": 0
+  },
+  "current_level": 3
+}
