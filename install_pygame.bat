@@ -1,0 +1,6 @@
+@echo off
+echo 正在安装 Pygame (兼容版)...
+py -m pip install pygame==2.5.2 -i https://pypi.tuna.tsinghua.edu.cn/simple --trusted-host pypi.tuna.tsinghua.edu.cn
+echo 安装完成！正在启动超级玛丽...
+py mario.py
+pause
